@@ -1,0 +1,8 @@
+{
+  "monthly": 10000,
+  "years": 10,
+  "annual_return": 0.10,
+  "annual_volatility": 0.15,
+  "paths": 2000,
+  "seed": 7
+}
