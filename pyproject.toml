@@ -7,7 +7,7 @@ name = "sip-range-simulator"
 version = "0.1.0"
 description = "Simulate a range of outcomes for a monthly investment plan, for teaching only"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "Proprietary"}
 requires-python = ">=3.10"
 dependencies = []
 
